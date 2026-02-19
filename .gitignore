@@ -1,0 +1,14 @@
+# Visual Studio cache and settings
+.vs/
+
+# Compiled output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.docuser
+
+# Build log
+*.log

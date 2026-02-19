@@ -1,0 +1,6 @@
+@PinChange.Api_HostAddress = http://localhost:5005
+
+GET {{PinChange.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

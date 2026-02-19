@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="PinChange.Api/PinChange.Api.csproj" />
+  <Project Path="PinChange.Application/PinChange.Application.csproj" />
+  <Project Path="PinChange.Domain/PinChange.Domain.csproj" />
+  <Project Path="PinChange.Iso8583/PinChange.Iso8583.csproj" />
+  <Project Path="PinChange.Networking/PinChange.Networking.csproj" />
+</Solution>

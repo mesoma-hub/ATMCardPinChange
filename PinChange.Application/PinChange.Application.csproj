@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PinChange.Iso8583\PinChange.Iso8583.csproj" />
+    <ProjectReference Include="..\PinChange.Networking\PinChange.Networking.csproj" />
+  </ItemGroup>
+
+</Project>
